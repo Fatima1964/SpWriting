@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Brainstorm",
+    "short": "Gather ideas",
+    "teach": "Write short notes about your topic. Choose details that belong together.",
+    "task": "List three or four ideas. Put a star beside the most useful ones.",
+    "icon": "light",
+    "key": "ideas"
+  },
+  {
+    "name": "Plan",
+    "short": "Put ideas in order",
+    "teach": "Decide what your reader needs first, next, and last. Use notes before writing sentences.",
+    "task": "Plan your opening, supporting details, and closing.",
+    "icon": "list",
+    "key": "plan"
+  },
+  {
+    "name": "Draft",
+    "short": "Write a first version",
+    "teach": "Turn your plan into connected sentences. Keep your attention on the message.",
+    "task": "Write a first paragraph in your own words. Use the plan beside you.",
+    "icon": "edit",
+    "key": "draft"
+  },
+  {
+    "name": "Revise",
+    "short": "Improve the meaning",
+    "teach": "Read as if you were your classmate. Add, remove, replace, or move an idea to make the paragraph clearer.",
+    "task": "Copy your draft, then improve at least one idea, detail, or transition.",
+    "icon": "refresh",
+    "key": "revise"
+  },
+  {
+    "name": "Edit",
+    "short": "Check the language",
+    "teach": "Read slowly. Check capital letters, verb forms, spelling, and end marks.",
+    "task": "Copy your revised paragraph. Check each sentence and fix language errors.",
+    "icon": "check",
+    "key": "edit"
+  },
+  {
+    "name": "Publish",
+    "short": "Prepare a final copy",
+    "teach": "Read your paragraph aloud. Give your reader a clean copy with a clear opening, useful details, and a closing.",
+    "task": "Copy your edited paragraph. Read it once more and prepare your final version.",
+    "icon": "book",
+    "key": "passage"
+  }
+]

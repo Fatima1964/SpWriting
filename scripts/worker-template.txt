@@ -1,0 +1,22 @@
+function bytes(encoded) {
+  return Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+}
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === '/api/studio') {
+      const email = (request.headers.get('oai-authenticated-user-email') || '').trim().toLowerCase();
+      const owner = !!email && await digest(email) === ownerDigest;
+      const query = async (sql, values=[]) => {
+        const statement=env.DB.prepare(sql);
+        const result=await (values.length?statement.bind(...values):statement).all();
+        return result.results;
+      };
+      return handle(request, query, {owner,setupCode:env.TEACHER_SETUP_CODE,client:request.headers.get('cf-connecting-ip')||'classroom',download:id=>bytes(decks[id])});
+    }
+    const asset=files[url.pathname==='/'?'/index.html':url.pathname];
+    if (!asset || !['GET','HEAD'].includes(request.method)) return new Response('Page not found',{status:404});
+    return new Response(request.method==='HEAD'?null:bytes(asset[1]),{headers:{'Content-Type':asset[0],'X-Content-Type-Options':'nosniff','Cache-Control':url.pathname.startsWith('/art/')?'public, max-age=86400':'no-cache'}});
+  }
+};
+

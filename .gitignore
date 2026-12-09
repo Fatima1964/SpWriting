@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build-web/
+.env
+.local/
+*.tgz
+

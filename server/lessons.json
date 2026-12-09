@@ -1,0 +1,867 @@
+[
+  {
+    "id": 1,
+    "title": "My favorite place",
+    "genre": "Personal description",
+    "band": "Getting started",
+    "goal": "Introduce one place and support it with two details.",
+    "prompt": "Describe a place where you feel comfortable. Help a classmate picture it.",
+    "ideas": [
+      "window seat",
+      "soft cushion",
+      "light on the page",
+      "football scores"
+    ],
+    "plan": "Beginning: Name the window seat. Middle: Describe the cushion and the light. Ending: Explain why I return.",
+    "draft": "My favorite place is our window seat. It has a cushion. There is light. I like sitting there.",
+    "revise": "Replace “There is light” with a detail a reader can picture. Leave out football scores because they introduce another topic.",
+    "edit": "my favorite place is our window seat. → My favorite place is our window seat. Start the opening sentence with a capital letter.",
+    "passage": "My favorite place is our window seat. A soft green cushion fits beside the glass. Sunlight falls straight onto my book. I go there after school for a quiet moment.",
+    "frame": "My favorite place is ___. I notice ___. I like it because ___.",
+    "bank": [
+      "quiet",
+      "beside",
+      "soft",
+      "bright"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which opening tells the reader the topic?",
+        "options": [
+          "My favorite place is our balcony.",
+          "I have a blue ruler.",
+          "It is nice."
+        ],
+        "correct": 0,
+        "hint": "Name the place in your opening sentence."
+      },
+      {
+        "q": "Which detail belongs in a paragraph about a balcony?",
+        "options": [
+          "Our class starts at eight.",
+          "Two mint pots sit beside the rail.",
+          "My shoes are new."
+        ],
+        "correct": 1,
+        "hint": "Look for something you could see on the balcony."
+      }
+    ],
+    "exit": "Name a place and write a topic sentence plus one matching detail.",
+    "exitCriteria": [
+      "Names one place",
+      "Includes a clear topic sentence",
+      "Adds a detail about the same place"
+    ],
+    "quiz": {
+      "q": "Which ending keeps the focus?",
+      "options": [
+        "I go back to the balcony to watch the sky.",
+        "We have a spelling test.",
+        "My bag has two pockets."
+      ],
+      "correct": 0,
+      "hint": "The ending returns to the place."
+    },
+    "missionTask": "Write a paragraph about a different spot at home or school. Describe two details and tell why this place matters to you.",
+    "missionPassage": "",
+    "lookFor": [
+      "Names one place in the opening",
+      "Adds two specific details about it",
+      "Ends with a feeling or reason"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "An everyday object",
+    "genre": "Descriptive writing",
+    "band": "Getting started",
+    "goal": "Replace vague words with details about shape, material, or use.",
+    "prompt": "Describe an object you carry so a partner could identify it.",
+    "ideas": [
+      "water bottle",
+      "silver",
+      "dent near the lid",
+      "cold after practice"
+    ],
+    "plan": "Beginning: Introduce the bottle. Middle: Describe two identifying details and its use. Ending: Explain why it stays in my bag.",
+    "draft": "My bottle is nice. It is silver. It has a mark. I use it every day.",
+    "revise": "Change “a mark” to “a small dent below the lid.” A precise detail helps a reader recognize the bottle.",
+    "edit": "it keeps my water cold → It keeps my water cold. Fix the capital letter and end mark.",
+    "passage": "My silver water bottle travels to school with me. A small dent sits below its blue lid. Its metal sides keep my water cold during practice. I always pack it before I leave home.",
+    "frame": "My ___ has ___. I use it when ___.",
+    "bank": [
+      "smooth",
+      "round",
+      "metal",
+      "below"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which detail gives the clearest picture?",
+        "options": [
+          "It is great.",
+          "It is a thing.",
+          "A red zipper runs along the top."
+        ],
+        "correct": 2,
+        "hint": "Choose a detail you could draw."
+      },
+      {
+        "q": "Which sentence tells the object's use?",
+        "options": [
+          "The case holds my colored pencils.",
+          "The case is thin.",
+          "The case has black dots."
+        ],
+        "correct": 0,
+        "hint": "Use means what an object does."
+      }
+    ],
+    "exit": "Introduce a familiar object. Replace one vague detail with a precise one.",
+    "exitCriteria": [
+      "Names the object",
+      "Describes one visible feature",
+      "Uses a precise word"
+    ],
+    "quiz": {
+      "q": "Which word describes a surface?",
+      "options": [
+        "Yesterday",
+        "Rough",
+        "Quickly"
+      ],
+      "correct": 1,
+      "hint": "Rough tells how a surface feels."
+    },
+    "missionTask": "Describe a different useful object without using nice or good. Give two identifying details and explain its use.",
+    "missionPassage": "",
+    "lookFor": [
+      "Introduces the object",
+      "Gives two precise details",
+      "Explains its use"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Someone I admire",
+    "genre": "Character description",
+    "band": "Getting started",
+    "goal": "Show a character trait through a person's actions.",
+    "prompt": "Describe a person you admire. Show what they do to earn your respect.",
+    "ideas": [
+      "aunt",
+      "patient",
+      "waited beside my bike",
+      "let me try again"
+    ],
+    "plan": "Beginning: Name my aunt and her trait. Middle: Show how she acted when I learned to ride. Ending: Link her actions to the trait.",
+    "draft": "My aunt is patient. She helped me ride. She was patient with me. I admire her.",
+    "revise": "Replace the repeated trait with an action: She held my seat while I found my balance.",
+    "edit": "She wait beside my bike. → She waits beside my bike. Use waits with she in the present tense.",
+    "passage": "My aunt shows patience when she teaches me. She holds my bike seat while I find my balance. When I wobble, she waits beside me until I am ready to try again. Her calm voice makes a hard lesson feel possible.",
+    "frame": "I admire ___ because ___. For example, ___.",
+    "bank": [
+      "patient",
+      "generous",
+      "careful",
+      "for example"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which action shows generosity?",
+        "options": [
+          "Rami carries a blue bag.",
+          "Rami shares his last pencil.",
+          "Rami arrives at eight."
+        ],
+        "correct": 1,
+        "hint": "Look for an action that gives something to someone else."
+      },
+      {
+        "q": "Which sentence shows patience?",
+        "options": [
+          "She is tall.",
+          "She likes cycling.",
+          "She explains the step again slowly."
+        ],
+        "correct": 2,
+        "hint": "Look for what the person does when someone needs more time."
+      }
+    ],
+    "exit": "Name someone, name a trait, and give one action showing it.",
+    "exitCriteria": [
+      "Names a person",
+      "Identifies a trait",
+      "Connects an action to the trait"
+    ],
+    "quiz": {
+      "q": "Which detail best supports the word helpful?",
+      "options": [
+        "He lent me his notes when I missed class.",
+        "He has brown eyes.",
+        "He owns a red cap."
+      ],
+      "correct": 0,
+      "hint": "Lending notes helps someone catch up."
+    },
+    "missionTask": "Write about a different person who shows a positive trait. Use two actions to help your reader understand the trait.",
+    "missionPassage": "",
+    "lookFor": [
+      "Names the person and trait",
+      "Supports the trait with two actions",
+      "Ends by explaining the person's effect on others"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A small moment",
+    "genre": "Personal narrative",
+    "band": "Building detail",
+    "goal": "Tell one short event in time order.",
+    "prompt": "Tell the story of a moment that changed how you felt.",
+    "ideas": [
+      "before the bell",
+      "missing key",
+      "under my scarf",
+      "relief"
+    ],
+    "plan": "Beginning: The bell is about to ring. Middle: I search my bag and lift my scarf. Ending: I find the key and feel relieved.",
+    "draft": "I lost my key. I found it. I was worried. I looked in my bag.",
+    "revise": "Move the worry and the search before finding the key. Add the sound of the bell to make the moment clear.",
+    "edit": "Yesterday I look in my bag. → Yesterday I looked in my bag. Keep the action in the past.",
+    "passage": "Yesterday I reached the school gate as the first bell rang. I felt for my key, but my pocket was empty. First, I searched the bottom of my bag. Then I lifted my scarf and saw the key on its cord. I let out a long breath and hurried inside.",
+    "frame": "At first, ___. A moment later, ___. In the end, ___.",
+    "bank": [
+      "first",
+      "then",
+      "suddenly",
+      "finally"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which event should come first?",
+        "options": [
+          "I thanked my friend.",
+          "I noticed my pencil was missing.",
+          "My friend found it."
+        ],
+        "correct": 1,
+        "hint": "Begin with the event that starts the problem."
+      },
+      {
+        "q": "Which sentence shows relief?",
+        "options": [
+          "I checked the same pocket twice.",
+          "I wondered where it was.",
+          "My shoulders relaxed when I saw it."
+        ],
+        "correct": 2,
+        "hint": "Think about how a person feels after a problem ends."
+      }
+    ],
+    "exit": "Write three sentences about one short event. Put the actions in time order.",
+    "exitCriteria": [
+      "Stays with one event",
+      "Puts actions in order",
+      "Shows a feeling"
+    ],
+    "quiz": {
+      "q": "Which verb fits a past event?",
+      "options": [
+        "I find the key yesterday.",
+        "I found the key yesterday.",
+        "I will find the key yesterday."
+      ],
+      "correct": 1,
+      "hint": "Found is the past form of find."
+    },
+    "missionTask": "Tell about a different small surprise. Give the beginning, two connected actions, and an ending showing how you felt.",
+    "missionPassage": "",
+    "lookFor": [
+      "Opens with the situation",
+      "Orders the actions clearly",
+      "Shows a feeling by the end"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Teach a routine",
+    "genre": "How-to writing",
+    "band": "Building detail",
+    "goal": "Explain a routine in an order a beginner can follow.",
+    "prompt": "Teach a new classmate how to pack a school bag for the next day.",
+    "ideas": [
+      "timetable",
+      "matching books",
+      "pencil case",
+      "check again"
+    ],
+    "plan": "Goal: Pack the right materials. Steps: Read the timetable, choose books, add supplies. Ending: Check the bag.",
+    "draft": "Pack your bag. Put things in it. Look at your timetable. You are ready.",
+    "revise": "Put the timetable first because it tells you which books to choose. Replace things with the names of supplies.",
+    "edit": "Next put the books inside. → Next, put the books inside. Add a comma after the opening transition.",
+    "passage": "Packing your school bag takes three simple steps. First, read tomorrow’s timetable and lay out the books you need. Next, put the books in your bag with the largest one at the back. Finally, add your pencil case and water bottle. Check the timetable once more before you close the bag.",
+    "frame": "To ___, follow these steps. First, ___. Next, ___. Finally, ___.",
+    "bank": [
+      "first",
+      "next",
+      "finally",
+      "check"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "What belongs before putting books in the bag?",
+        "options": [
+          "Zip the bag closed.",
+          "Check the timetable.",
+          "Carry the bag outside."
+        ],
+        "correct": 1,
+        "hint": "Which step tells you what to pack?"
+      },
+      {
+        "q": "Which direction would help a beginner most?",
+        "options": [
+          "Do the thing.",
+          "Get ready.",
+          "Place the largest book at the back."
+        ],
+        "correct": 2,
+        "hint": "A clear direction names an action and an object."
+      }
+    ],
+    "exit": "Teach two connected steps in a routine. Tell why their order matters.",
+    "exitCriteria": [
+      "Names the routine",
+      "Gives two clear actions",
+      "Explains their order"
+    ],
+    "quiz": {
+      "q": "Which sentence gives a direction?",
+      "options": [
+        "Place the page on the desk.",
+        "The desk is brown.",
+        "Yesterday I sat here."
+      ],
+      "correct": 0,
+      "hint": "Place is an action word directing the reader."
+    },
+    "missionTask": "Teach a new student a different school or home routine. Give at least three ordered steps and a final check.",
+    "missionPassage": "",
+    "lookFor": [
+      "Introduces the goal",
+      "Uses clear verbs and ordered steps",
+      "Ends with a useful final check"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "A place through my senses",
+    "genre": "Sensory description",
+    "band": "Building detail",
+    "goal": "Choose sensory details to create one clear mood.",
+    "prompt": "Take a reader into a place that feels peaceful or busy.",
+    "ideas": [
+      "school garden",
+      "soft buzz",
+      "cool shade",
+      "mint smell",
+      "quiet mood"
+    ],
+    "plan": "Opening: Establish a peaceful garden. Middle: Move from sounds to touch and smell. Closing: Return to the quiet mood.",
+    "draft": "The garden is peaceful. There are some sounds. There are plants. I sit under a tree. It is peaceful.",
+    "revise": "Replace two general statements with the soft buzz of bees and the smell of mint. Use details that fit the calm mood.",
+    "edit": "The leaves moves in the wind. → The leaves move in the wind. A plural subject takes move.",
+    "passage": "The school garden feels peaceful before class. Bees hum softly above the mint leaves. Cool shade covers my arms as I sit under the tree. When I brush the plants, a fresh scent rises. I stay still for a moment and listen.",
+    "frame": "From where I stand, I hear ___. When I touch ___, ___.",
+    "bank": [
+      "hum",
+      "rustle",
+      "shade",
+      "scent"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which detail creates a peaceful mood?",
+        "options": [
+          "A bell shrieked above us.",
+          "A hammer struck the gate.",
+          "Leaves whispered in the breeze."
+        ],
+        "correct": 2,
+        "hint": "Choose the gentlest sound."
+      },
+      {
+        "q": "Which sentence describes touch?",
+        "options": [
+          "Cool tiles pressed against my feet.",
+          "Tea smelled sweet.",
+          "Someone called my name."
+        ],
+        "correct": 0,
+        "hint": "Touch describes what skin feels."
+      }
+    ],
+    "exit": "Name your setting and mood. Write two details from different senses.",
+    "exitCriteria": [
+      "Names a setting and mood",
+      "Uses two different senses",
+      "Chooses details matching the mood"
+    ],
+    "quiz": {
+      "q": "Which revision makes “It smelled good” clearer?",
+      "options": [
+        "It was nice.",
+        "The smell of warm bread filled the room.",
+        "There was a smell."
+      ],
+      "correct": 1,
+      "hint": "Warm bread names the source of the smell."
+    },
+    "missionTask": "Describe a different place at a particular time of day. Use at least two senses and keep the mood consistent.",
+    "missionPassage": "",
+    "lookFor": [
+      "Introduces place and mood",
+      "Uses specific details from two senses",
+      "Ends with an image matching the mood"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Compare two places",
+    "genre": "Comparison",
+    "band": "Making connections",
+    "goal": "Organize similarities and differences around the same features.",
+    "prompt": "Compare two places to study. Help a classmate choose one.",
+    "ideas": [
+      "library and kitchen",
+      "both have tables",
+      "noise differs",
+      "help nearby differs"
+    ],
+    "plan": "Topic: Two study spaces. Feature 1: A desk or table in both. Feature 2: Sound level. Ending: Choose a space for a task.",
+    "draft": "The library has tables. Our kitchen has tables. The library has books. Our kitchen has a sink. I study.",
+    "revise": "Compare each place using the same feature. Replace the sink detail with the sounds you hear while studying.",
+    "edit": "Both places has a table. → Both places have a table. Both places is plural.",
+    "passage": "The library and our kitchen both give me a table for homework. In the library, people turn pages quietly. At home, pots clatter while my family cooks. However, the kitchen is a good place to ask my brother for help. I choose the library when I need to read closely.",
+    "frame": "Both ___ and ___ have ___. In contrast, ___.",
+    "bank": [
+      "both",
+      "while",
+      "however",
+      "unlike"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which pair compares the same feature?",
+        "options": [
+          "Library hours and park grass.",
+          "Noise in the library and noise at home.",
+          "Kitchen chairs and library books."
+        ],
+        "correct": 1,
+        "hint": "Ask one question about both places."
+      },
+      {
+        "q": "Which word signals a difference?",
+        "options": [
+          "Similarly",
+          "Also",
+          "However"
+        ],
+        "correct": 2,
+        "hint": "The word must show a change from one idea to another."
+      }
+    ],
+    "exit": "Compare two places using one shared feature and one difference.",
+    "exitCriteria": [
+      "Names both places",
+      "Identifies a similarity",
+      "Makes a comparison on the same feature"
+    ],
+    "quiz": {
+      "q": "Which closing gives the comparison a purpose?",
+      "options": [
+        "Both places exist.",
+        "The kitchen is in my house.",
+        "I choose the library for silent reading."
+      ],
+      "correct": 2,
+      "hint": "The closing helps the reader make a choice."
+    },
+    "missionTask": "Compare two different places to spend a school break. Use the same features for both and recommend one for a particular activity.",
+    "missionPassage": "",
+    "lookFor": [
+      "Compares the same features",
+      "Uses a comparison transition accurately",
+      "Concludes with a choice and reason"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Explain a change",
+    "genre": "Cause and effect",
+    "band": "Making connections",
+    "goal": "Trace how one cause leads to a result.",
+    "prompt": "Explain what happened when a classroom changed its plant-care routine.",
+    "ideas": [
+      "new watering chart",
+      "each pair takes one turn",
+      "fewer missed days",
+      "firm leaves"
+    ],
+    "plan": "Cause: Students introduced a chart. Link: Each pair knew its day. Effect: Watering became regular. Result: Leaves stood up.",
+    "draft": "Our class plant looked weak. We made a chart. The plant looked better. We have a green board.",
+    "revise": "Remove the board detail. Explain how the chart changed what students did before describing the leaves.",
+    "edit": "Because each pair knew its day. → Because each pair knew its day, someone checked the soil every morning. Complete the thought.",
+    "passage": "Our class fern began to look healthier after we changed its care routine. We put a watering chart beside the pot. Because each pair knew its day, someone checked the soil every morning. The soil stayed moist, and the drooping leaves stood up again. A small change in our routine made the care more regular.",
+    "frame": "Because ___, ___. As a result, ___.",
+    "bank": [
+      "because",
+      "led to",
+      "therefore",
+      "as a result"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which is a cause in the model?",
+        "options": [
+          "The leaves stood up.",
+          "The soil stayed moist.",
+          "The class introduced a chart."
+        ],
+        "correct": 2,
+        "hint": "Find the change that started the chain."
+      },
+      {
+        "q": "Which sentence connects the cause and action?",
+        "options": [
+          "Pairs knew when to check the soil because their names were on the chart.",
+          "The pot was brown.",
+          "The fern was near a door."
+        ],
+        "correct": 0,
+        "hint": "A link explains how one change produced the next."
+      }
+    ],
+    "exit": "Name a change. Explain one action it caused and one result.",
+    "exitCriteria": [
+      "Identifies the cause",
+      "Explains a link in the chain",
+      "Names a related result"
+    ],
+    "quiz": {
+      "q": "Which is an effect of putting labels on boxes?",
+      "options": [
+        "Students asked for labels first.",
+        "Students found supplies faster.",
+        "The labels are made of paper."
+      ],
+      "correct": 1,
+      "hint": "An effect is a result of the change."
+    },
+    "missionTask": "Explain how a different change in a school routine affected students. Trace the cause, a middle step, and an observable result.",
+    "missionPassage": "",
+    "lookFor": [
+      "Identifies the original change",
+      "Explains how it led to a result",
+      "Ends with a specific effect"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Solve a school problem",
+    "genre": "Problem and solution",
+    "band": "Making connections",
+    "goal": "Describe a problem, propose a fix, and explain how it would help.",
+    "prompt": "Suggest a practical way to reduce lost items at school.",
+    "ideas": [
+      "scarves left after lunch",
+      "tray by exit",
+      "name tags",
+      "weekly check"
+    ],
+    "plan": "Problem: Scarves go missing. Solution: Labeled tray. How: Return scarves to one place. Check: Count unclaimed scarves on Friday.",
+    "draft": "We lose scarves. We need a tray. A tray is good. We should fix this.",
+    "revise": "Tell who uses the tray, where it goes, and how to check whether it helps. These details make a solution testable.",
+    "edit": "The tray help students. → The tray helps students. Match the verb to the singular subject.",
+    "passage": "Several scarves are left on the playground after lunch. Our class could put a labeled tray beside the playground door. Students who find a scarf would place it in the tray, and its owner would know where to look. On Friday, our class helper would count the scarves still waiting. Fewer unclaimed scarves would suggest the tray is helping.",
+    "frame": "One problem is ___. We could ___. This would help because ___.",
+    "bank": [
+      "solution",
+      "prevent",
+      "collect",
+      "check"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which solution addresses lost scarves directly?",
+        "options": [
+          "A longer lunch break.",
+          "A labeled return tray.",
+          "New classroom curtains."
+        ],
+        "correct": 1,
+        "hint": "Match the action to the problem."
+      },
+      {
+        "q": "Which detail shows whether the idea worked?",
+        "options": [
+          "The tray is blue.",
+          "The tray is plastic.",
+          "Fewer scarves remain unclaimed."
+        ],
+        "correct": 2,
+        "hint": "Look for a change you could count or observe."
+      }
+    ],
+    "exit": "Name a school problem, one realistic solution, and a way to check it.",
+    "exitCriteria": [
+      "Defines a specific problem",
+      "Proposes a realistic action",
+      "Suggests an observable result"
+    ],
+    "quiz": {
+      "q": "Which sentence explains how a solution helps?",
+      "options": [
+        "One return spot gives everyone the same place to look.",
+        "The tray arrived yesterday.",
+        "Friday is a school day."
+      ],
+      "correct": 0,
+      "hint": "It explains the connection between the tray and finding a scarf."
+    },
+    "missionTask": "Choose a different school problem. Explain its effect, suggest a realistic solution, and say how the class would check its success.",
+    "missionPassage": "",
+    "lookFor": [
+      "Explains the problem and its effect",
+      "Describes how the solution would work",
+      "Gives a way to judge success"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Build an opinion",
+    "genre": "Persuasive writing",
+    "band": "Independent voice",
+    "goal": "Support a clear opinion and respond to another point of view.",
+    "prompt": "Should students have five quiet reading minutes after lunch? Take a position.",
+    "ideas": [
+      "claim: yes",
+      "time to settle",
+      "borrowed books",
+      "concern: lost class time"
+    ],
+    "plan": "Opening: State a position. Reason: Quiet reading helps the transition. Example: Readers begin while others settle. Other view: Five minutes costs time. Response: Try a timer. Ending: Restate the request.",
+    "draft": "We should read after lunch. It is good. I like books. Some people disagree. Let us read.",
+    "revise": "Replace the vague reason with a classroom example. Name a real concern and answer it respectfully.",
+    "edit": "I enjoy reading but I worry about time. → I enjoy reading, but I worry about time. Separate the two complete thoughts.",
+    "passage": "Our class should try five minutes of quiet reading after lunch. Opening a book gives us a calm way to settle at our desks. For example, early arrivals could begin reading while classmates put their bags away. Some students worry about losing lesson time. A timer would keep the break short. I think a one-week trial is worth trying.",
+    "frame": "State your claim in your own words. Use a reason, an example, a concern, and a response.",
+    "bank": [
+      "in my view",
+      "for example",
+      "although",
+      "trial"
+    ],
+    "source": "",
+    "practice": [
+      {
+        "q": "Which sentence is a clear claim?",
+        "options": [
+          "The library has shelves.",
+          "Our school should offer a lunchtime book club.",
+          "Lunch starts at noon."
+        ],
+        "correct": 1,
+        "hint": "A claim takes a position someone might question."
+      },
+      {
+        "q": "Which response answers the time concern?",
+        "options": [
+          "Everyone likes books.",
+          "Our books have covers.",
+          "A timer would limit reading to five minutes."
+        ],
+        "correct": 2,
+        "hint": "The response must address the concern raised."
+      }
+    ],
+    "exit": "Write a claim, a reason, and a respectful response to one possible concern.",
+    "exitCriteria": [
+      "Takes a clear position",
+      "Supports it with a reason",
+      "Responds to a relevant concern"
+    ],
+    "quiz": {
+      "q": "Which phrase introduces another point of view?",
+      "options": [
+        "For example",
+        "Some classmates worry",
+        "As a result"
+      ],
+      "correct": 1,
+      "hint": "It signals another person's concern."
+    },
+    "missionTask": "Take a position on offering a weekly student-choice activity. Support it with an example and address one reasonable objection.",
+    "missionPassage": "",
+    "lookFor": [
+      "States a clear claim",
+      "Supports the claim with a reason and example",
+      "Addresses another view respectfully"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Write from evidence",
+    "genre": "Evidence-based explanation",
+    "band": "Independent voice",
+    "goal": "Use exact data and explain what the numbers support.",
+    "prompt": "Explain which visit time was more popular in a sample library count. Use the source.",
+    "ideas": [
+      "Monday lunch 18",
+      "Monday after school 9",
+      "Tuesday lunch 16",
+      "Tuesday after school 11"
+    ],
+    "plan": "Point: Lunch was busier on both days. Evidence: Compare lunch and after-school counts for each day. Explanation: Both comparisons point the same way. Limit: Two days.",
+    "draft": "Lunch is always the busiest. Eighteen students came. Eleven came too. This proves everyone loves lunch visits.",
+    "revise": "Label each number with day and time. Limit the conclusion to the two days observed. The count does not explain why students came.",
+    "edit": "On monday, 18 students visited at lunch. → On Monday, 18 students visited at lunch. Capitalize the day.",
+    "passage": "Lunch was the busier library time on both days in the class count. On Monday, 18 students came at lunch and 9 came after school. On Tuesday, the counts were 16 at lunch and 11 after school. In each pair, the lunch count was higher. These two days suggest a lunchtime pattern, although more days would give a clearer picture.",
+    "frame": "Introduce the source. Choose two exact comparisons. Explain what they support and where the evidence ends.",
+    "bank": [
+      "the count shows",
+      "compared with",
+      "on both days",
+      "suggests"
+    ],
+    "source": "Class library count (sample data)\nMonday: 18 visits at lunch, 9 after school.\nTuesday: 16 visits at lunch, 11 after school.",
+    "practice": [
+      {
+        "q": "Which sentence uses Monday's counts accurately?",
+        "options": [
+          "At lunch 18 visited, compared with 9 after school.",
+          "At lunch 9 visited, compared with 18 after school.",
+          "At lunch 16 visited, compared with 11 after school."
+        ],
+        "correct": 0,
+        "hint": "Read the Monday row and keep each number with its time."
+      },
+      {
+        "q": "Which conclusion stays within the evidence?",
+        "options": [
+          "Every student prefers lunch.",
+          "Lunch was busier on the two recorded days.",
+          "Lunch is always busier."
+        ],
+        "correct": 1,
+        "hint": "The source covers two days and counts visits."
+      }
+    ],
+    "exit": "Use one pair of numbers, explain the comparison, and state one limit of the source.",
+    "exitCriteria": [
+      "Reports two values accurately",
+      "Explains what the pair shows",
+      "Limits the claim to the source"
+    ],
+    "quiz": {
+      "q": "Do the counts tell us why children visited?",
+      "options": [
+        "Yes, because lunch was quieter.",
+        "Yes, because everyone came twice.",
+        "No. The counts record visits and give no reasons."
+      ],
+      "correct": 2,
+      "hint": "A visitor count alone does not record motives."
+    },
+    "missionTask": "Read the new game-club count. Explain which game had more players on the two days, using both days as evidence. State one limitation.",
+    "missionPassage": "Game club log (sample data)\nWednesday: chess 12 players, word games 8 players.\nThursday: chess 10 players, word games 7 players.",
+    "lookFor": [
+      "Uses accurate figures from both days",
+      "Explains the pattern in the comparisons",
+      "Limits the conclusion to the evidence"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "A proposal for our school",
+    "genre": "Independent proposal",
+    "band": "Independent voice",
+    "goal": "Combine a claim, evidence, reasoning, and a practical next step.",
+    "prompt": "Write to the class council. Propose a trial to reduce the line at the pencil sharpener.",
+    "ideas": [
+      "morning waits 6, 7, 5 students",
+      "sharpened-pencil cup",
+      "class helper",
+      "compare lines after trial"
+    ],
+    "plan": "Request: Trial a pencil exchange. Evidence: Three morning counts. Reason: Exchange is quicker than sharpening. Concern: Refills. Action: Assign a helper and count again.",
+    "draft": "We need more pencils. The line is long. A cup might help. Please buy things for us.",
+    "revise": "Replace the broad request with one doable trial. Cite the counts, explain how the trial would help, and assign responsibility.",
+    "edit": "The helper count the line each morning. → The helper counts the line each morning. Keep the subject and verb in agreement.",
+    "passage": "Our class council should try a pencil exchange for one week. The line at the sharpener held six, seven, and five students on three mornings. A cup of sharp pencils would let a student swap one and start work. Some classmates worry the cup would run empty. A class helper could refill it after lunch. I ask the council to approve the trial and compare next week’s line counts with these three.",
+    "frame": "Choose your own structure. Make the request easy for your audience to act on.",
+    "bank": [
+      "proposal",
+      "evidence",
+      "concern",
+      "measure"
+    ],
+    "source": "Class helper’s notebook (sample data)\nStudents waiting at the sharpener: Monday 6, Tuesday 7, Wednesday 5. A spare cup and a box of pencils are available.",
+    "practice": [
+      {
+        "q": "Which request is specific enough for a trial?",
+        "options": [
+          "Improve everything in school.",
+          "Make mornings better.",
+          "Try a pencil exchange for one week."
+        ],
+        "correct": 2,
+        "hint": "Name one action and a time limit."
+      },
+      {
+        "q": "Which detail would help the council decide whether to continue?",
+        "options": [
+          "The helper's favorite color.",
+          "Line counts before and after the trial.",
+          "How many pencils have stripes."
+        ],
+        "correct": 1,
+        "hint": "Measure the problem the trial is meant to solve."
+      }
+    ],
+    "exit": "State a request, cite one source detail, and explain how the class would judge the result.",
+    "exitCriteria": [
+      "Makes a specific request",
+      "Connects the request to evidence",
+      "Gives a way to check the result"
+    ],
+    "quiz": {
+      "q": "Which sentence best addresses a reader's concern?",
+      "options": [
+        "Everybody should agree.",
+        "This is a wonderful idea.",
+        "A helper could refill the cup so it stays stocked."
+      ],
+      "correct": 2,
+      "hint": "The response describes an action that deals with a concern."
+    },
+    "missionTask": "Write to the school council using the lunch-queue notes. Propose one trial, use evidence, answer a reasonable concern, and explain how the council would decide whether to continue.",
+    "missionPassage": "Lunch-queue notes (sample data)\nAt 12:10 on Monday, 14 students waited for food. At the same time on Tuesday, 16 waited. The class has one serving table and one spare table. Two helpers are available each day.",
+    "lookFor": [
+      "Makes a practical request for the council",
+      "Uses accurate evidence and explains the reasoning",
+      "Addresses a concern and defines a measure of success"
+    ]
+  }
+]
